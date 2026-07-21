@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <meta http-equiv="content-type" content="text/html;charset=utf-8" />
   <head>
@@ -135,7 +135,7 @@
               ><i class="bi bi-hdd-stack navicon"></i> Services</a
             >
           </li>
-          <li class="dropdown">
+          <!-- <li class="dropdown">
             <a href="#"
               ><i class="bi bi-menu-button navicon"></i> <span>Dropdown</span>
               <i class="bi bi-chevron-down toggle-dropdown"></i
@@ -159,7 +159,7 @@
               <li><a href="#">Dropdown 3</a></li>
               <li><a href="#">Dropdown 4</a></li>
             </ul>
-          </li>
+          </li> -->
           <li>
             <a href="#contact"
               ><i class="bi bi-envelope navicon"></i> Contact</a
@@ -1400,13 +1400,7 @@
             </div>
 
             <div class="col-lg-7">
-              <form
-                action="https://themewagon.github.io/iPortfolio/forms/contact.php"
-                method="post"
-                class="php-email-form"
-                data-aos="fade-up"
-                data-aos-delay="200"
-              >
+              <form class="php-email-form" id="contactForm">
                 <div class="row gy-4">
                   <div class="col-md-6">
                     <label for="name-field" class="pb-2">Your Name</label>
@@ -1538,6 +1532,12 @@
 
     <!-- Main JS File -->
     <script src="assets/js/main.js"></script>
+    <!-- NodeMailer -->
+    <!-- <script src="assets/js/nodemailer.js"></script> -->
+    <!-- EmailJS -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <!-- contact form -->
+    <script src="assets/js/contact.js"></script>
   </body>
 
   <!-- Mirrored from themewagon.github.io/iPortfolio/ by HTTrack Website Copier/3.x [XR&CO'2014], Thu, 04 Sep 2025 07:24:10 GMT -->
